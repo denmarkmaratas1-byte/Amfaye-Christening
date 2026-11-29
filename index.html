@@ -1,0 +1,1271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christening Invitation | Little Princess</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #eeb5c7;
+    --light-pink: #fff0f5;
+    --dark-pink: #bd7893;
+    --rose: #d998ad;
+    --white: #fffdfd;
+    --cream: #fffaf5;
+    --gold: #d9bd98;
+    --text: #765361;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light-pink);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+section {
+    min-height: 100vh;
+    padding: 75px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+    position: relative;
+    z-index: 3;
+}
+
+.pink-bg {
+    background:
+        radial-gradient(circle at 10% 15%, #fff 0 2px, transparent 3px),
+        radial-gradient(circle at 90% 75%, #fff 0 2px, transparent 3px),
+        linear-gradient(145deg, #fffafd, #fce3eb, #fff6f8);
+
+    background-size: 65px 65px, 90px 90px, cover;
+}
+
+/* ===================================
+   DECORATIVE CORNERS
+=================================== */
+
+.corner {
+    position: absolute;
+    z-index: 1;
+    font-size: 45px;
+    opacity: .75;
+    animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.corner.top-left {
+    top: 25px;
+    left: 15px;
+}
+
+.corner.top-right {
+    top: 30px;
+    right: 15px;
+    animation-delay: 1s;
+}
+
+.corner.bottom-left {
+    bottom: 30px;
+    left: 15px;
+}
+
+.corner.bottom-right {
+    bottom: 30px;
+    right: 15px;
+    animation-delay: 2s;
+}
+
+@keyframes gentleFloat {
+    0%,100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+/* ===================================
+   SATIN BOWS
+=================================== */
+
+.bow {
+    position: relative;
+    display: inline-block;
+    width: 75px;
+    height: 50px;
+    margin: 10px;
+}
+
+.bow::before,
+.bow::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    width: 38px;
+    height: 37px;
+    background: linear-gradient(
+        135deg,
+        #fffafd,
+        #efb5c8,
+        #d991aa
+    );
+    border: 1px solid #e7b1c2;
+    box-shadow: inset 3px 3px 7px #ffffffa8;
+}
+
+.bow::before {
+    left: 0;
+    border-radius: 70% 15% 70% 20%;
+    transform: rotate(25deg);
+}
+
+.bow::after {
+    right: 0;
+    border-radius: 15% 70% 20% 70%;
+    transform: rotate(-25deg);
+}
+
+.bow .center {
+    position: absolute;
+    z-index: 2;
+    width: 19px;
+    height: 20px;
+    background: linear-gradient(135deg, #fff, #e5a5ba);
+    border: 1px solid #d994aa;
+    border-radius: 40%;
+    left: 28px;
+    top: 14px;
+}
+
+.bow .tail {
+    position: absolute;
+    top: 30px;
+    left: 31px;
+    width: 13px;
+    height: 25px;
+    background: linear-gradient(90deg, #f7cbd8, #fff);
+    clip-path: polygon(0 0,100% 0,100% 100%,50% 75%,0 100%);
+}
+
+.bow.white::before,
+.bow.white::after {
+    background: linear-gradient(135deg, #fff, #fce9ef, #e8cbd5);
+    border-color: #f1dce4;
+}
+
+.bow.white .center {
+    background: linear-gradient(135deg, white, #f3dce4);
+}
+
+/* ===================================
+   BALLOONS
+=================================== */
+
+.balloon {
+    position: absolute;
+    width: 55px;
+    height: 72px;
+    border-radius: 50%;
+    z-index: 1;
+    animation: balloonMove 4s ease-in-out infinite;
+
+    box-shadow:
+        inset -8px -8px 14px #0000000d,
+        inset 8px 8px 15px #ffffff99,
+        0 8px 18px #a9697b22;
+}
+
+.balloon::before {
+    content: '';
+    position: absolute;
+    bottom: -7px;
+    left: 24px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 9px solid currentColor;
+}
+
+.balloon::after {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 85px;
+    background: #c99aab;
+    top: 79px;
+    left: 27px;
+}
+
+.balloon.pink {
+    background: linear-gradient(135deg, #ffe6ee, #eaa9c0);
+    color: #eaa9c0;
+}
+
+.balloon.white {
+    background: linear-gradient(135deg, #ffffff, #f1dce5);
+    color: #f1dce5;
+}
+
+.balloon.rose {
+    background: linear-gradient(135deg, #f8d4df, #d991aa);
+    color: #d991aa;
+}
+
+.b1 {
+    top: 12%;
+    left: 7%;
+}
+
+.b2 {
+    top: 25%;
+    right: 8%;
+    animation-delay: 1s;
+}
+
+.b3 {
+    bottom: 15%;
+    left: 8%;
+    animation-delay: 2s;
+}
+
+.b4 {
+    bottom: 18%;
+    right: 8%;
+    animation-delay: .5s;
+}
+
+@keyframes balloonMove {
+    0%,100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-18px) rotate(5deg);
+    }
+}
+
+/* ===================================
+   INTRO
+=================================== */
+
+#intro {
+    background: linear-gradient(
+        145deg,
+        #fff9fb,
+        #f8dce6,
+        #fff5f8
+    );
+}
+
+.intro-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 12vw, 85px);
+    color: var(--dark-pink);
+    text-shadow: 2px 3px 5px #dba9ba55;
+}
+
+.intro-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #9b7381;
+    margin-top: 10px;
+}
+
+.envelope {
+    width: min(320px, 82vw);
+    height: 215px;
+    position: relative;
+    margin: 45px auto;
+    cursor: pointer;
+    perspective: 1000px;
+    filter: drop-shadow(0 15px 18px #b96c8740);
+    transition: transform .4s;
+}
+
+.envelope:hover {
+    transform: translateY(-8px);
+}
+
+.envelope-base {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #f9dce6, #df9eb5);
+    border-radius: 8px;
+}
+
+.envelope-base::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #f6cbd9, #e6a7bc);
+    clip-path: polygon(
+        0 0, 50% 55%, 100% 0, 100% 100%, 0 100%
+    );
+}
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #fff2f6, #eab3c6);
+    clip-path: polygon(0 0, 100% 0, 50% 60%);
+    transform-origin: top;
+    transition: transform 1s ease;
+    z-index: 4;
+}
+
+.envelope-letter {
+    position: absolute;
+    left: 10%;
+    top: 10%;
+    width: 80%;
+    height: 80%;
+    background: #fffafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    color: var(--dark-pink);
+    transition: transform 1s ease;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.envelope.open .envelope-letter {
+    transform: translateY(-130px);
+    z-index: 5;
+}
+
+.seal {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #d994aa, #ae657f);
+    border: 5px solid #fce8ef;
+    outline: 2px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 28px;
+    z-index: 6;
+    transition: opacity .5s;
+}
+
+.envelope.open .seal {
+    opacity: 0;
+}
+
+.click-text {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #b36e88;
+    font-weight: 600;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    50% { opacity: .45; }
+}
+
+/* ===================================
+   RIBBON LABEL
+=================================== */
+
+.ribbon {
+    display: inline-block;
+    position: relative;
+    padding: 13px 28px;
+    margin: 20px 0;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #d48da5,
+        #f5cbd7,
+        #d48da5
+    );
+
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+    box-shadow: 0 5px 12px #c27d942b;
+}
+
+.ribbon::before,
+.ribbon::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    border-top: 23px solid #c77d97;
+    border-bottom: 23px solid #c77d97;
+}
+
+.ribbon::before {
+    left: -17px;
+    border-left: 17px solid transparent;
+}
+
+.ribbon::after {
+    right: -17px;
+    border-right: 17px solid transparent;
+}
+
+/* ===================================
+   MAIN INVITATION CARD
+=================================== */
+
+#invitation {
+    background: linear-gradient(135deg, #fce7ed, #fff8fa);
+}
+
+.invitation-card {
+    position: relative;
+    padding: 45px 25px;
+    background: linear-gradient(145deg, #fffefd, #fff6f8);
+    border: 2px solid #e9c1ce;
+    outline: 1px solid #d8b58f;
+    outline-offset: 7px;
+    box-shadow: 0 15px 40px #bd789333;
+    border-radius: 12px;
+}
+
+.invitation-card::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #e5c5b1;
+    pointer-events: none;
+    border-radius: 7px;
+}
+
+.invitation-card .top-bow {
+    margin-top: -30px;
+    margin-bottom: 10px;
+}
+
+.small-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #a77c89;
+    text-transform: uppercase;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: #c47e98;
+}
+
+.baby-photo-frame {
+    width: 225px;
+    height: 260px;
+    margin: 25px auto;
+    padding: 9px;
+    background: white;
+    border: 2px solid #e4bdca;
+    box-shadow: 0 10px 25px #bd789933;
+    transform: rotate(-2deg);
+    position: relative;
+}
+
+.baby-photo-frame::before {
+    content: '♡';
+    position: absolute;
+    top: -22px;
+    right: -18px;
+    font-size: 38px;
+    color: #d994aa;
+    z-index: 2;
+}
+
+.baby-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #fce6ed;
+}
+
+.baby-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 8vw, 49px);
+    color: #ae687f;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.invite-text {
+    font-size: 13px;
+    line-height: 2;
+    margin: 20px 0;
+    color: #846775;
+}
+
+.ornament {
+    color: #d6a4b5;
+    font-size: 23px;
+    letter-spacing: 8px;
+    margin: 15px 0;
+}
+
+/* ===================================
+   CHRISTENING DETAILS
+=================================== */
+
+#details {
+    background: linear-gradient(145deg, #fff6f9, #f6dce6);
+}
+
+.details-card {
+    padding: 40px 25px;
+    background: #fffafc;
+    border: 2px solid #ecc7d3;
+    outline: 1px solid var(--gold);
+    outline-offset: 6px;
+    box-shadow: 0 12px 35px #b96c872b;
+    border-radius: 12px;
+    position: relative;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #ad6d84;
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    margin: 35px 0;
+}
+
+.detail-icon {
+    width: 85px;
+    height: 85px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, white, #fce5ed);
+    border: 1px solid #e9c4d0;
+    border-radius: 50%;
+    font-size: 38px;
+    box-shadow: 0 6px 15px #bd789922;
+}
+
+.detail-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #b06b85;
+    margin: 15px 0;
+}
+
+.detail-item p {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.divider {
+    width: 75%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d8bb91,
+        #e4a8bc,
+        #d8bb91,
+        transparent
+    );
+    margin: 30px auto;
+    position: relative;
+}
+
+.divider::after {
+    content: '♡';
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fffafc;
+    padding: 0 12px;
+    color: #d994aa;
+    font-size: 20px;
+}
+
+.location-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #e5afc1, #c57d98);
+    color: white;
+    border: 1px solid #f5d5df;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px #bd789933;
+    transition: .3s;
+}
+
+.location-button:hover {
+    transform: translateY(-4px);
+    background: #b86c89;
+}
+
+/* ===================================
+   REMINDERS
+=================================== */
+
+#reminders {
+    background: linear-gradient(135deg, #fff7fa, #f8dfe8);
+}
+
+.reminder-card {
+    padding: 40px 25px;
+    background: #fffafc;
+    border: 2px solid #edc6d2;
+    outline: 1px solid var(--gold);
+    outline-offset: 6px;
+    box-shadow: 0 12px 35px #bd789933;
+    border-radius: 12px;
+    position: relative;
+}
+
+.reminder-list {
+    list-style: none;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.reminder-list li {
+    padding: 16px 12px;
+    margin: 12px 0;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #fff0f5, #fffafc);
+    border: 1px solid #f0d6df;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.reminder-list li span {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.thank-you {
+    margin-top: 35px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 43px;
+    color: #c47e98;
+}
+
+/* ===================================
+   FLOWER PETALS
+=================================== */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    z-index: 20;
+    pointer-events: none;
+    color: #d994aa;
+    animation: falling linear forwards;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-30px) rotate(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: .8;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(500deg);
+        opacity: 0;
+    }
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer {
+    background: linear-gradient(135deg, #e6aabe, #c77f99, #edc4d1);
+    padding: 45px 20px;
+    text-align: center;
+    color: white;
+    border-top: 5px double #fff2f6;
+}
+
+footer h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width: 480px) {
+
+    section {
+        padding: 65px 20px;
+    }
+
+    .invitation-card,
+    .details-card,
+    .reminder-card {
+        padding: 38px 20px;
+    }
+
+    .baby-photo-frame {
+        width: 195px;
+        height: 230px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .script {
+        font-size: 36px;
+    }
+
+    .balloon {
+        transform: scale(.75);
+    }
+
+    .ribbon {
+        font-size: 10px;
+        padding: 12px 18px;
+    }
+
+    .corner {
+        font-size: 32px;
+    }
+
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ===================================
+     PAGE 1: OPENING ENVELOPE
+=================================== -->
+
+<section id="intro" class="pink-bg">
+
+    <div class="balloon pink b1"></div>
+    <div class="balloon white b2"></div>
+    <div class="balloon rose b3"></div>
+    <div class="balloon pink b4"></div>
+
+    <div class="corner top-left">🌸</div>
+    <div class="corner top-right">🦋</div>
+    <div class="corner bottom-left">🤍</div>
+    <div class="corner bottom-right">🌷</div>
+
+    <div class="container">
+
+        <div class="bow">
+            <span class="center"></span>
+            <span class="tail"></span>
+        </div>
+
+        <h1 class="intro-title">
+            You're Invited!
+        </h1>
+
+        <p class="intro-subtitle">
+            A DAY FULL OF LOVE & BLESSINGS
+        </p>
+
+        <div class="ornament">♡ ✧ ♡</div>
+
+        <div class="ribbon">
+            A SPECIAL CHRISTENING
+        </div>
+
+        <div class="envelope" id="envelope"
+             onclick="openInvitation()">
+
+            <div class="envelope-base"></div>
+
+            <div class="envelope-letter">
+                <span>With Love ♡</span>
+            </div>
+
+            <div class="envelope-flap"></div>
+
+            <div class="seal">♡</div>
+
+        </div>
+
+        <p class="click-text">
+            ✧ CLICK THE ENVELOPE TO OPEN ✧
+        </p>
+
+        <div class="bow white">
+            <span class="center"></span>
+            <span class="tail"></span>
+        </div>
+
+        <p style="font-family:'Great Vibes';font-size:28px;color:#bc8095;">
+            A little angel's special day
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     PAGE 2: CHRISTENING INVITATION
+=================================== -->
+
+<section id="invitation" class="pink-bg">
+
+    <div class="balloon white b1"></div>
+    <div class="balloon pink b2"></div>
+
+    <div class="corner top-left">🌷</div>
+    <div class="corner top-right">🎀</div>
+    <div class="corner bottom-left">🦋</div>
+    <div class="corner bottom-right">🌸</div>
+
+    <div class="container">
+
+        <div class="invitation-card">
+
+            <div class="bow top-bow">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+            <p class="small-title">
+                WITH BLESSED HEARTS
+            </p>
+
+            <div class="ornament">
+                ♡ ✧ ♡ ✧ ♡
+            </div>
+
+            <p class="script">
+                Together with our family,
+            </p>
+
+            <p class="invite-text">
+                We joyfully invite you to celebrate
+                the Holy Christening of our precious
+                little princess.
+            </p>
+
+            <div class="ribbon">
+                HOLY CHRISTENING AND 1ST BIRTHDAY CELEBRATION
+            </div>
+
+            <!-- REPLACE baby.jpg WITH YOUR PHOTO -->
+
+            <div class="baby-photo-frame">
+
+                <img
+                    src="c:\Denmark\Amfaye\amfaye.jpg"
+                    class="baby-photo"
+                    alt="Baby Christening Photo"
+                >
+
+            </div>
+
+            <p class="small-title">
+                OUR LITTLE ANGEL
+            </p>
+
+            <!-- CHANGE BABY NAME -->
+
+            <h1 class="baby-name">
+                Natalie Amber Faye Lapore
+            </h1>
+
+            <div class="ornament">
+                ♡ ✧ ♡
+            </div>
+
+            <p class="script">
+                A precious gift from heaven
+            </p>
+
+            <p class="invite-text">
+                A little blessing, a beautiful soul,
+                and a lifetime of love.
+
+                <br><br>
+
+                We would be delighted to have you
+                witness this special milestone
+                as our little angel receives
+                God's blessing.
+            </p>
+
+            <div class="ribbon">
+                YOU ARE WARMLY INVITED
+            </div>
+
+            <div class="bow white">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     PAGE 3: CHRISTENING DETAILS
+=================================== -->
+
+<section id="details" class="pink-bg">
+
+    <div class="balloon pink b1"></div>
+    <div class="balloon white b2"></div>
+
+    <div class="corner top-left">🎀</div>
+    <div class="corner bottom-right">🌸</div>
+
+    <div class="container">
+
+        <div class="details-card">
+
+            <div class="bow">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+            <h1 class="section-title">
+                Christening Details
+            </h1>
+
+            <div class="ornament">♡ ✧ ♡</div>
+
+            <!-- DATE -->
+
+            <div class="detail-item">
+
+                <div class="detail-icon">📅</div>
+
+                <h3>Date & Time</h3>
+
+                <p>
+                    December 13, 2026
+                    <br>
+                    Sunday
+                    <br><br>
+                    <strong>10:00 AM</strong>
+                    <br>
+                    Christening Ceremony
+                </p>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- CHURCH -->
+
+            <div class="detail-item">
+
+                <div class="detail-icon">⛪</div>
+
+                <h3>Church Ceremony</h3>
+
+                <p>
+                    <strong>St. Michael the Archangel Parish Church - Poblacion</strong>
+                    <br>
+                    Marilao, Bulacan, Philippines
+                </p>
+
+                <!-- GOOGLE MAPS LINK -->
+                <a
+                    href="https://maps.app.goo.gl/sq9MmEzMc6sJkXu1A"
+                    target="_blank"
+                    class="location-button"
+                >
+                    📍 VIEW CHURCH LOCATION
+                </a>
+
+            </div>
+
+            <div class="divider"></div>
+
+            <p class="script">
+                Your presence is our blessing
+            </p>
+
+            <div class="bow white">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     PAGE 4: REMINDERS
+=================================== -->
+
+<section id="reminders" class="pink-bg">
+
+    <div class="balloon white b1"></div>
+    <div class="balloon rose b2"></div>
+
+    <div class="corner top-left">🌷</div>
+    <div class="corner top-right">🦋</div>
+
+    <div class="container">
+
+        <div class="reminder-card">
+
+            <div class="bow">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+            <h1 class="section-title">
+                Gentle Reminders
+            </h1>
+
+            <p class="script">
+                A few little things to remember
+            </p>
+
+            <div class="ornament">♡ ✧ ♡</div>
+
+            <ul class="reminder-list">
+
+                <li>
+                    <span>⏰</span>
+                    Kindly arrive on time for the
+                    Christening ceremony.
+                </li>
+
+                <li>
+                    <span>🤍</span>
+                    Please observe proper decorum
+                    inside the church.
+                </li>
+
+                <li>
+                    <span>🙏</span>
+                    Let us keep the ceremony peaceful
+                    and meaningful.
+                </li>
+
+                <li>
+                    <span>🧴</span>
+                    Please sanitize your hands.
+                </li>
+
+                <li>
+                    <span>🚭</span>
+                    No smoking, please.
+                </li>
+
+                <li>
+                    <span>📸</span>
+                    Feel free to capture beautiful
+                    memories of this special day.
+                </li>
+
+            </ul>
+
+            <div class="divider"></div>
+
+            <p class="script">
+                Thank You!
+            </p>
+
+            <p class="invite-text">
+                We are truly grateful to have you
+                share this blessed moment with us.
+
+                Your presence and prayers mean
+                so much to our family.
+            </p>
+
+            <div class="bow white">
+                <span class="center"></span>
+                <span class="tail"></span>
+            </div>
+
+            <div class="thank-you">
+                With Love & Blessings ♡
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+     FOOTER
+=================================== -->
+
+<footer>
+
+    <div class="bow white">
+        <span class="center"></span>
+        <span class="tail"></span>
+    </div>
+
+    <h2>God Bless Our Little Angel</h2>
+
+    <p>
+        A beautiful beginning filled with
+        love, faith, and endless blessings.
+    </p>
+
+    <p style="margin-top:20px;font-size:22px;">
+        ♡ 🌸 🎀 🤍 🌸 ♡
+    </p>
+
+    <p style="margin-top:20px;font-size:11px;">
+        Made with love for our little princess
+    </p>
+
+</footer>
+
+
+<!-- ===================================
+     JAVASCRIPT
+=================================== -->
+
+<script>
+
+/* ENVELOPE ANIMATION */
+
+let invitationOpened = false;
+
+function openInvitation() {
+
+    if (invitationOpened) return;
+
+    invitationOpened = true;
+
+    const envelope = document.getElementById('envelope');
+
+    envelope.classList.add('open');
+
+    setTimeout(function() {
+
+        document.getElementById('invitation')
+            .scrollIntoView({
+                behavior: 'smooth'
+            });
+
+    }, 1500);
+
+}
+
+
+/* FALLING PETALS */
+
+function createPetal() {
+
+    const petal = document.createElement('div');
+
+    petal.className = 'petal';
+
+    const decorations = [
+        '🌸',
+        '✿',
+        '❀',
+        '♡',
+        '🌷'
+    ];
+
+    petal.innerHTML =
+        decorations[
+            Math.floor(Math.random() * decorations.length)
+        ];
+
+    petal.style.left = Math.random() * 100 + 'vw';
+
+    petal.style.fontSize =
+        (12 + Math.random() * 15) + 'px';
+
+    petal.style.animationDuration =
+        (7 + Math.random() * 6) + 's';
+
+    document.body.appendChild(petal);
+
+    setTimeout(function() {
+        petal.remove();
+    }, 14000);
+
+}
+
+
+/* START PETAL ANIMATION */
+
+setInterval(createPetal, 1200);
+
+</script>
+
+</body>
+</html>
